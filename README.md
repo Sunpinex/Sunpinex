@@ -30,7 +30,6 @@ Before diving into graduate research, I worked as a front-end engineer, which ga
 ### 🌱 Currently Working On
 - Exploring learned and differentiable approaches to database query optimization
 - Reading and reproducing papers in AI4DB & database systems
-- Writing my master's thesis and building reproducible research codebases
 
 ---
 
